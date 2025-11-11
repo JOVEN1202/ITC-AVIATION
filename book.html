@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book | Aviabook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo-text">AVIABOOK</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="book.html" class="active">Book</a></li>
+        <li><a href="promos.html">Promos</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <h1>Book Your Flight</h1>
+    <form class="booking-form">
+      <label>From:</label>
+      <input type="text" placeholder="Origin Country/City" required>
+      <label>To:</label>
+      <input type="text" placeholder="Destination Country/City" required>
+      <label>Date:</label>
+      <input type="date" required>
+      <label>Passengers:</label>
+      <input type="number" min="1" value="1" required>
+      <button type="submit" class="btn">Search Flights</button>
+    </form>
+
+    <!-- Flight results -->
+    <div id="flight-results" class="grid"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
